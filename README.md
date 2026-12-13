@@ -5,7 +5,7 @@ A **100% pure-code** procedural Victory Day 2026 poster uniting Bangladesh's thr
 > **Zero Photoshop. Zero Canva. Zero external images or CDN fonts.**  
 > Every brick, concrete slab, Bangla relief sculpture, water ripple, Shapla lily, peace dove, and crimson sunbeam is mathematically computed and rendered in **HTML5 Canvas 2D** at **2400 &times; 3200 px**.
 
-![Victory Day 2026 Procedural Poster](./output/code-of-victory-2026-poster.png)
+![Victory Day 2026 Procedural Poster](./code-of-victory-2026-poster.png)
 
 ## Procedural Architecture (`src/poster.js`)
 
