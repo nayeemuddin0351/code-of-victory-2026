@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Code of Victory 2026 — Pure Procedural Poster</title>
+  <link rel="stylesheet" href="./src/styles.css" />
+</head>
+<body>
+  <div id="gallery-shell" class="gallery-shell">
+    <header class="top-bar">
+      <div class="brand">
+        <span class="dot"></span>
+        <span>মহান বিজয় দিবস ২০২৬ &bull; VICTORY DAY 1952 &bull; 1971 &bull; 2024</span>
+      </div>
+      <div class="meta-pill">100% Pure HTML5 Canvas 2D &bull; 2400 &times; 3200 px</div>
+    </header>
+
+    <main class="stage">
+      <div class="canvas-frame">
+        <canvas id="poster" width="2400" height="3200"></canvas>
+      </div>
+    </main>
+
+    <footer class="action-bar">
+      <button id="btn-download" class="btn btn-primary" type="button">
+        Download 2400&times;3200 PNG
+      </button>
+      <button id="btn-replay" class="btn btn-secondary" type="button">
+        Replay Live Code-Draw
+      </button>
+      <button id="btn-blueprint" class="btn btn-ghost" type="button" aria-pressed="false">
+        Toggle Math Blueprint
+      </button>
+    </footer>
+  </div>
+
+  <!-- Used by headless export.mjs (?dump=1) to extract lossless 2400x3200 PNG data -->
+  <pre id="png-data" hidden></pre>
+
+  <script src="./src/poster.js" defer></script>
+</body>
+</html>
